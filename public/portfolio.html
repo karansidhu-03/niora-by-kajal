@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Niora by Kajal - Portfolio Gallery. View our stunning nail art designs, custom gel press-ons, and beauty transformations.">
+    <meta name="keywords" content="nail art portfolio, gel press-ons, nail designs, beauty gallery, nail art gallery">
+    <meta name="author" content="Niora by Kajal">
+    <title>Portfolio Gallery - Niora by Kajal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Niora by Kajal</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#booking" class="nav-link">Book Now</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <div class="portfolio-hero-content">
+                <h1>Our Portfolio Gallery</h1>
+                <p>Discover the artistry and creativity behind every nail design</p>
+                
+                <!-- Test Button for Lightbox -->
+                <button onclick="openLightbox('floral-spring')" style="background: var(--primary-pink); color: white; border: none; padding: 12px 24px; border-radius: 25px; margin: 20px; cursor: pointer;">
+                    🧪 Test Lightbox
+                </button>
+                
+                <div class="portfolio-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Designs Created</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Categories -->
+    <section class="portfolio-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All Designs</button>
+                <button class="filter-btn" data-filter="nail-art">Nail Art</button>
+                <button class="filter-btn" data-filter="gel-pressons">Gel Press-Ons</button>
+                <button class="filter-btn" data-filter="manicure">Manicure</button>
+                <button class="filter-btn" data-filter="special-occasions">Special Occasions</button>
+                <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio-gallery">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Nail Art Designs -->
+                <div class="gallery-item" data-category="nail-art" data-design="floral-spring">
+                    <div class="gallery-image">
+                        <img src="images/portfolio/floral-spring-design/f1.png" alt="Floral Spring Design - Beautiful Nail Art">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Floral Spring Design</h3>
+                                <p>Delicate floral pattern with pastel colors</p>
+                                <button class="view-btn" onclick="openLightbox('floral-spring')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nail-art" data-design="beautiful-nail-art">
+                    <div class="gallery-image">
+                        <img src="images/portfolio/beautiful-nail-art/b1.png" alt="Beautiful Nail Art Design">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Beautiful Nail Art</h3>
+                                <p>Stunning nail art design with elegant details</p>
+                                <button class="view-btn" onclick="openLightbox('beautiful-nail-art')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gel Press-Ons -->
+                <div class="gallery-item" data-category="gel-pressons" data-design="custom-gel-pressons">
+                    <div class="gallery-image">
+                        <img src="images/1.PNG" alt="Custom Gel Press-Ons">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Custom Gel Press-Ons</h3>
+                                <p>Personalized designs for special occasions</p>
+                                <button class="view-btn" onclick="openLightbox('custom-gel-pressons')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="gel-pressons" data-design="luxury-gel-pressons">
+                    <div class="gallery-image">
+                        <img src="images/2.PNG" alt="Luxury Gel Press-Ons">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Luxury Gel Press-Ons</h3>
+                                <p>Premium finishes with high-end materials</p>
+                                <button class="view-btn" onclick="openLightbox('luxury-gel-pressons')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manicure -->
+                <div class="gallery-item" data-category="manicure" data-design="classic-manicure">
+                    <div class="gallery-image">
+                        <img src="images/1.PNG" alt="Classic Manicure">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Classic Manicure</h3>
+                                <p>Timeless elegance with perfect nail shaping</p>
+                                <button class="view-btn" onclick="openLightbox('classic-manicure')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Occasions -->
+                <div class="gallery-item" data-category="special-occasions" data-design="wedding-elegance">
+                    <div class="gallery-image">
+                        <img src="images/2.PNG" alt="Wedding Nail Design">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Wedding Elegance</h3>
+                                <p>Bridal nail art with pearl and crystal accents</p>
+                                <button class="view-btn" onclick="openLightbox('wedding-elegance')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seasonal -->
+                <div class="gallery-item" data-category="seasonal" data-design="holiday-sparkle">
+                    <div class="gallery-image">
+                        <img src="images/1.PNG" alt="Holiday Nail Design">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Holiday Sparkle</h3>
+                                <p>Festive designs with glitter and seasonal colors</p>
+                                <button class="view-btn" onclick="openLightbox('holiday-sparkle')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add more gallery items as needed -->
+                <div class="gallery-item" data-category="nail-art" data-design="abstract-art">
+                    <div class="gallery-image">
+                        <img src="images/2.PNG" alt="Abstract Nail Design">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Abstract Art</h3>
+                                <p>Creative abstract designs with bold colors</p>
+                                <button class="view-btn" onclick="openLightbox('abstract-art')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="gel-pressons" data-design="handmade-gel-sets">
+                    <div class="gallery-image">
+                        <img src="images/1.PNG" alt="Handmade Gel Sets">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Handmade Gel Sets</h3>
+                                <p>Artisanal designs crafted with attention to detail</p>
+                                <button class="view-btn" onclick="openLightbox('handmade-gel-sets')">
+                                    <i class="fas fa-eye"></i> View Gallery
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Love What You See?</h2>
+                <p>Book an appointment to get your own custom nail art or order our gel press-on sets</p>
+                <div class="cta-buttons">
+                    <a href="index.html#booking" class="btn btn-primary">Book Appointment</a>
+                    <a href="index.html#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Niora by Kajal</h3>
+                    <p>Premium nail art and beauty services for the modern woman who deserves the best.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Nail Art</li>
+                        <li>Manicure</li>
+                        <li>Pedicure</li>
+                        <li>Waxing</li>
+                        <li>Threading</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Gel Nail Products</h3>
+                    <ul>
+                        <li>Custom Gel Press-Ons</li>
+                        <li>Reusable Extensions</li>
+                        <li>Handmade Sets</li>
+                        <li>Luxury Press-Ons</li>
+                        <li>Personalized Tips</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: ######</p>
+                    <p>Email: info@niorabykajal.com</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Niora by Kajal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimalistic Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal">
+        <div class="lightbox-content">
+            <span class="close-lightbox">&times;</span>
+            
+            <!-- Image Counter -->
+            <div class="image-counter">
+                <span id="currentImageNumber">1</span> / <span id="totalImages">1</span>
+            </div>
+            
+            <!-- Main Image Container -->
+            <div class="lightbox-image-container">
+                <img id="lightboxImage" src="" alt="Nail Art Design">
+                <div class="image-placeholder" id="imagePlaceholder" style="display: none;">
+                    <i class="fas fa-image"></i>
+                </div>
+                
+                <!-- Navigation Buttons - Positioned beside the image -->
+                <div class="lightbox-navigation">
+                    <button class="nav-btn prev-btn" onclick="previousImage()" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="nav-btn next-btn" onclick="nextImage()" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
